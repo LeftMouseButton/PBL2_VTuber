@@ -1,0 +1,14 @@
+[project]
+name = "vtuber-reverse-rec"
+version = "0.1.0"
+description = "Reverse recommendation of VTubers for game marketing using stream + collab graphs"
+requires-python = ">=3.10"
+dependencies = [
+  "networkx>=3.2",
+]
+
+[project.scripts]
+vtuber-rec = "vtuber_reverse_rec.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
